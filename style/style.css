@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+.str {
+    height: 70px;
+    padding-bottom: 80px;
+}
+
+.sts {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 15px;
+}
+
+.sts p {
+    font-size: 12px;
+}
+
+.st h2 {
+    margin-top: 16px;
+    width: 10%;
+    position: relative;
+    top: 25px;
+    left: 30px;
+}
+
+.ct img {
+
+    color: white;
+    position: relative;
+    left: 1280px;
+    bottom: 40px;
+    margin-left: 20px;
+}
+#vv {
+    text-align: center;
+    margin-top: 10px;
+}
+.gss img {
+  width: 100%;
+  margin-top: 26px;
+
+}
+.gss h2 {
+    margin-top: -170px;
+    margin-left: 70px;
+    line-height: 32px;
+}
+.gss button {
+    border: solid black 1px;
+    padding: 15px 75px;
+    margin-left: 71px;
+    margin-top: 40px;
+    background-color: rgba(241, 246, 250, 0.467);
+
+}
+#rec {
+    text-align: center;
+    margin-top: 135px;
+    font-weight: 500px;
+    letter-spacing: 1px;
+    font-size: 35px;
+}
+ .images  {
+    width: 20%;
+    line-height: 30px;
+    margin-top: 90px;
+    
+ }
+ .images button {
+    background-color: black;
+    color: white;
+    width: 290px;
+    padding: 15px;
+ }
+ .images p {
+    color: gray;
+ }
+ .stock {
+    display: flex;
+    justify-content: space-around;
+
+ }
+ .bu button {
+    background-color: black;
+    color: white;
+    padding: 15px 75px;
+    margin-left: 580px;
+    margin-top: 121px;
+ }
+ .comp h1 {
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 1000;
+    margin-left: -48px;
+    font-size: 40px;
+    
+ }
+ .hovv img {
+    height: 340px;
+    width: 25%;
+    margin-top: 50px;
+    transition: transform 0.5s ease-out;
+ }
+.hovv {
+    display: flex;
+    width: 100%;
+    
+}
+.hovv img:hover{
+    transform: scale(1.1);
+}
+.hovv-footer{
+    display: flex;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.hovv-footer h1{
+  margin-right: 370px;
+  margin-top: 12px;
+}
+.butons button {
+   background-color: black;
+    color: white;
+    padding: 15px 75px;
+    margin-left: 580px;
+    margin-top: 121px;
+}
+
+.two img{
+    width: 23%;
+    margin-right: 15px;
+    margin-left: 15px;
+}
+.two{
+    background-color: black;
+}
+.diss img {
+   width: 100%;
+   
+}
+.diss {
+        margin-top: 48px;
+        width: 25%;
+    
+}
+.diss h2 {
+    margin-left: 150px;
+   
+}
+.ddd {
+    display: flex;
+    gap: 18px;
+}
+.bg {
+    text-align: center;
+    margin-top: 100px;
+    line-height: 35px;
+    background-color: black;
+    width: 400px;
+    padding: 60px;
+    margin-left: 500px;
+    
+}
+.bg h3 {
+    color: white;
+}
+.bg p {
+    color: white;
+}
+.bg button {
+     background-color: black;
+    color: white;
+    padding: 15px 75px;
+    border: white solid 2px;
+}
+.fott {
+    display: flex;
+    line-height: 20px;
+    justify-content: center;
+    gap: 80px;
+    line-height: 30px;
+    margin-top: 70px;
+    
+}
+.fott p {
+    color: white;
+}
+footer {
+    background-color: black;
+    padding: 30px;
+    margin-top: 30px;
+}
+
